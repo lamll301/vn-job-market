@@ -473,7 +473,7 @@ class CrawlProgressDialog:
 
         self._stop_button = tk.Button(
             button_row,
-            text="Hủy tiến trình",
+            text="Cancel",
             command=self._on_cancel,
             bg=t.white,
             fg=t.cancel,

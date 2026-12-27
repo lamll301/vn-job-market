@@ -4,6 +4,7 @@ import threading
 import tkinter as tk
 from datetime import datetime
 from tkinter import ttk
+from ui.paths import resource_path
 
 import customtkinter as ctk
 
@@ -101,7 +102,8 @@ class MainWindow:
 
     def _configure_window(self):
         self.root.title("Vietnam Job Market")
-        self.root.iconbitmap("assets/sunflower_10761.ico")
+        # self.root.iconbitmap("assets/sunflower_10761.ico")
+        self.root.iconbitmap(resource_path("assets/sunflower_10761.ico"))
         self.root.resizable(True, True)
 
         self.root.minsize(

@@ -224,3 +224,14 @@ Mỗi trang tuyển dụng sẽ quản lý tỉnh/thành phố và ngành nghề
   * **Chuỗi nhóm ngành (`category_family`):** Copy đoạn mã sau `category_family=`.
     * *Ví dụ:* `category_family: "r257~b258_b259"`
   * **Tham số lọc (`params`):** Giữ nguyên các tham số cố định thu được từ URL (`type_keyword`, `disable_auto_detect_type_keyword`, `sba`, `saturday_status`).
+
+---
+
+## 4. Build ứng dụng desktop (PyInstaller)
+
+Khi đã kiểm tra giao diện (`app.py`) hiển thị đúng, chạy các lệnh sau trong **PowerShell** tại thư mục dự án (ví dụ `D:\workspace\job-crawler`):
+
+```powershell
+python -m PyInstaller --noconfirm --onedir --windowed --name JobCrawler --collect-all customtkinter app.py
+copy ..\.env dist\JobCrawler\
+.\dist\JobCrawler\JobCrawler.exe
